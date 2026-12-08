@@ -52,9 +52,12 @@ header{position:sticky;top:0;z-index:20;background:rgba(19,25,29,.94);backdrop-f
 .navlinks{display:flex;align-items:center;gap:22px;font-size:15px;color:#d6e0e3}
 .navlinks a:hover{color:var(--teal-bright)}
 .navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:12px;padding:13px 22px;font-weight:700;transition:.2s}
-.navcta,.btn-primary{background:var(--teal);color:#062126;box-shadow:0 8px 24px rgba(22,184,195,.22)}
-.navcta{padding:10px 18px;font-size:15px;border-radius:11px}
-.navcta:hover,.btn-primary:hover{background:#45d0d7;transform:translateY(-2px)}
+.navcta{background:var(--teal);color:#062126;box-shadow:0 8px 24px rgba(22,184,195,.22);padding:10px 18px;font-size:15px;border-radius:11px}
+.navcta:hover{background:#45d0d7;transform:translateY(-1px)}
+.btn-primary{background:#142126;color:#ffffff;box-shadow:0 6px 18px rgba(20,33,38,.14)}
+.btn-primary:hover{background:#22353c;transform:translateY(-1px)}
+.hero .btn-primary{background:var(--teal);color:#062126;box-shadow:0 8px 24px rgba(22,184,195,.22)}
+.hero .btn-primary:hover{background:#45d0d7;transform:translateY(-1px)}
 .btn-secondary{background:#ffffff;color:#172329;border:1px solid #c8d8da;box-shadow:0 2px 8px rgba(20,40,45,.04)}
 .btn-secondary:hover{background:#f3f9f9;border-color:#087d86;transform:translateY(-1px)}
 .menu{display:none;background:none;border:0;color:white;font-size:25px;padding:4px 8px}
@@ -70,7 +73,7 @@ h1{font-size:clamp(34px,4.1vw,54px);line-height:1.08;letter-spacing:-1.8px;margi
 .hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .btn{font-size:16px}
 .btn-ghost{border:1px solid rgba(255,255,255,.32);color:white;background:transparent}
-.btn-ghost:hover{border-color:var(--teal-bright);color:#90f0f0}
+.btn-ghost:hover{border-color:var(--teal-bright);color:#90f0f0;transform:translateY(-1px)}
 .micro{font-size:13.5px;color:#b2c0c5;margin-top:18px;line-height:1.55}
 
 .hero-visual{position:relative;min-height:470px;display:flex;align-items:center;justify-content:center;padding:0 18px}
@@ -196,29 +199,27 @@ section{padding:88px 0}
 .faq-split-list li{position:relative;padding-left:16px}
 .faq-split-list li::before{content:"•";position:absolute;left:0;color:var(--teal2);font-weight:700}
 
-/* Formulario anónimo de feedback: acotado y centrado */
+/* Formulario anónimo de feedback: contenedor limpio y preguntas separadas con sutileza */
 .feedback-sec{background:#fff}
 .feedback-card{max-width:840px;margin:36px auto 0;background:#f9fcfc;border:1px solid #dceaea;border-radius:24px;padding:34px;box-shadow:0 12px 34px rgba(20,40,45,.05)}
-.q-block{background:#fff;border:1px solid #e4ecec;border-radius:16px;padding:20px;margin-bottom:18px}
+.q-block{padding:22px 0;border-top:1px solid #e4ecec}
+.q-block:first-child{padding-top:0;border-top:0}
 .q-label{display:block;font-size:17px;font-weight:700;color:#172329;margin-bottom:12px}
 .q-sub{display:block;font-size:14px;color:var(--subtext);font-weight:400;margin-top:3px}
 .scale-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .scale-opt{position:relative}
 .scale-opt input{position:absolute;opacity:0;pointer-events:none}
-.scale-opt span{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid #cfe0e2;background:#f4f8f8;color:#172329;font-weight:700;font-size:14.5px;cursor:pointer;transition:.15s}
+.scale-opt span{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid #cfe0e2;background:#fff;color:#172329;font-weight:700;font-size:14.5px;cursor:pointer;transition:.15s}
 .scale-opt input:checked + span{background:var(--teal);color:#062126;border-color:var(--teal2);box-shadow:0 4px 12px rgba(22,184,195,.25)}
 .scale-opt span:hover{border-color:var(--teal2)}
 .tier-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
 .tier-opt{position:relative}
 .tier-opt input{position:absolute;opacity:0;pointer-events:none}
-.tier-opt span{display:block;padding:11px 14px;border-radius:12px;border:1px solid #cfe0e2;background:#f4f8f8;color:#172329;font-size:15px;font-weight:600;cursor:pointer;transition:.15s}
+.tier-opt span{display:block;padding:11px 14px;border-radius:12px;border:1px solid #cfe0e2;background:#fff;color:#172329;font-size:15px;font-weight:600;cursor:pointer;transition:.15s}
 .tier-opt input:checked + span{background:#e1f8f7;border-color:var(--teal2);color:#06494f;font-weight:700}
-.comment-box{width:100%;min-height:74px;border:1px solid #d4e2e4;border-radius:12px;padding:11px 13px;font-size:15px;color:#182329;background:#fcfefe;resize:vertical}
+.comment-box{width:100%;min-height:74px;border:1px solid #d4e2e4;border-radius:12px;padding:11px 13px;font-size:15px;color:#182329;background:#fff;resize:vertical}
 .comment-box::placeholder{color:#7c8d93}
-.feedback-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:8px}
-.feedback-output{margin-top:20px;background:#162227;color:#e6f2f4;border-radius:16px;padding:20px;font-size:14px;line-height:1.55;display:none}
-.feedback-output.show{display:block}
-.feedback-output pre{white-space:pre-wrap;word-break:break-word;margin:10px 0 0;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12.5px;color:#a8f0f2}
+.feedback-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:flex-start;padding-top:22px;border-top:1px solid #e4ecec}
 .feedback-msg{font-size:14px;font-weight:650;color:#087d86;margin-top:10px}
 
 /* Sobre el creador */
@@ -236,7 +237,7 @@ section{padding:88px 0}
 .cta h2{font-size:clamp(32px,4.2vw,52px);letter-spacing:-1.6px;line-height:1.08;margin:0 auto 15px;max-width:none}
 .cta p{font-size:var(--fs-sub);max-width:none;margin:0 auto 27px;color:#f0ffff;line-height:1.55}
 .cta .btn{background:#142126;color:white}
-.cta .btn:hover{background:#22353c}
+.cta .btn:hover{background:#22353c;transform:translateY(-1px)}
 .cta .btn-ghost{background:#ffffff;color:#142126;border:1px solid rgba(20,33,38,.14);box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .cta .btn-ghost:hover{background:#f2f8f8;border-color:#142126;transform:translateY(-1px)}
 .cta-note{font-size:14px;margin-top:16px;color:#e6ffff;font-weight:500}
@@ -389,8 +390,8 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
 <div class="trust">
  <div class="wrap trustrow">
   <span><i class="dot"></i> App web móvil ya operativa</span>
-  <span><i class="dot"></i> Acceso directo o instalación desde navegador</span>
-  <span><i class="dot"></i> 12 plantillas preconfiguradas + listas a medida</span>
+  <span><i class="dot"></i> Acceso directo o instalable desde el navegador</span>
+  <span><i class="dot"></i> Plantillas preconfiguradas y listas a medida</span>
   <span><i class="dot"></i> Edición compartida en tiempo real</span>
  </div>
 </div>
@@ -698,7 +699,7 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
    <p class="section-intro">Respondé de forma anónima con un puntaje del 1 al 10 y sumá tus comentarios abajo para ayudar a priorizar lo próximo.</p>
   </div>
 
-  <form class="feedback-card" id="anonFeedbackForm">
+  <form class="feedback-card" id="anonFeedbackForm" novalidate>
    <div class="q-block">
     <label class="q-label" for="c_idea">1. ¿Qué te parece la idea de Listanda? (1 al 10)
      <span class="q-sub">1 = poco atractiva · 10 = excelente idea</span>
@@ -785,16 +786,10 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
    </div>
 
    <div class="feedback-actions">
-    <button type="submit" class="btn btn-primary">Registrar respuesta anónima</button>
-    <button type="button" class="btn btn-secondary" id="copyFeedbackBtn">Copiar resumen</button>
+    <button type="submit" class="btn btn-primary" id="submitFeedbackBtn">Registrar respuesta anónima</button>
     <button type="button" class="btn btn-secondary" id="clearFeedbackBtn">Limpiar</button>
    </div>
    <div class="feedback-msg" id="feedbackStatus" role="status" aria-live="polite"></div>
-
-   <div class="feedback-output" id="feedbackOutput">
-    <strong>Resumen de tu respuesta anónima (listo para copiar o guardar):</strong>
-    <pre id="feedbackSummaryText"></pre>
-   </div>
   </form>
  </div>
 </section>
@@ -882,62 +877,74 @@ nav.querySelectorAll('a').forEach(a => {
   });
 });
 
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyUuJOF0KYM9Y-FvQUPsE7cdGZnE2-WrDNz5dE_UppI43i4GaEdDhgsEw6hQFLpuPmr/exec';
+
 const feedbackForm = document.getElementById('anonFeedbackForm');
-const feedbackOutput = document.getElementById('feedbackOutput');
-const feedbackSummaryText = document.getElementById('feedbackSummaryText');
 const feedbackStatus = document.getElementById('feedbackStatus');
-const copyFeedbackBtn = document.getElementById('copyFeedbackBtn');
+const submitFeedbackBtn = document.getElementById('submitFeedbackBtn');
 const clearFeedbackBtn = document.getElementById('clearFeedbackBtn');
 
-function buildFeedbackSummary() {
-  const getVal = (name) => {
-    const el = feedbackForm.querySelector(`input[name="${name}"]:checked`);
-    return el ? el.value : 'Sin puntaje';
+function collectFeedbackData() {
+  const getRadio = (name) => {
+    const checked = feedbackForm.querySelector(`input[name="${name}"]:checked`);
+    return checked ? checked.value : '';
   };
-  const getText = (id) => {
-    const val = document.getElementById(id).value.trim();
-    return val || 'Sin comentario';
-  };
+  const getText = (id) => document.getElementById(id).value.trim();
 
-  return [
-    'FEEDBACK ANÓNIMO - LISTANDA',
-    '---------------------------',
-    `1. Idea (1-10): ${getVal('q_idea')}/10`,
-    `   Comentario: ${getText('c_idea')}`,
-    `2. Planteo (1-10): ${getVal('q_planteo')}/10`,
-    `   Comentario: ${getText('c_planteo')}`,
-    `3. Uso frecuente (1-10): ${getVal('q_uso')}/10`,
-    `   Comentario: ${getText('c_uso')}`,
-    `4. Disposición a pagar (1-10): ${getVal('q_pago')}/10`,
-    `   Rango mensual: ${getVal('q_rango')}`,
-    `   Comentario: ${getText('c_pago')}`
-  ].join('\n');
+  return {
+    timestamp: new Date().toISOString(),
+    q_idea: getRadio('q_idea'),
+    c_idea: getText('c_idea'),
+    q_planteo: getRadio('q_planteo'),
+    c_planteo: getText('c_planteo'),
+    q_uso: getRadio('q_uso'),
+    c_uso: getText('c_uso'),
+    q_pago: getRadio('q_pago'),
+    q_rango: getRadio('q_rango'),
+    c_pago: getText('c_pago')
+  };
 }
 
-feedbackForm.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const summary = buildFeedbackSummary();
-  feedbackSummaryText.textContent = summary;
-  feedbackOutput.classList.add('show');
-  feedbackStatus.textContent = '¡Gracias! Tu respuesta anónima quedó registrada en pantalla.';
-});
+function hasAnyResponse(data) {
+  return Boolean(
+    data.q_idea || data.c_idea ||
+    data.q_planteo || data.c_planteo ||
+    data.q_uso || data.c_uso ||
+    data.q_pago || data.q_rango || data.c_pago
+  );
+}
 
-copyFeedbackBtn.addEventListener('click', async () => {
-  const summary = buildFeedbackSummary();
-  feedbackSummaryText.textContent = summary;
-  feedbackOutput.classList.add('show');
+feedbackForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const payload = collectFeedbackData();
+
+  if (!hasAnyResponse(payload)) {
+    feedbackStatus.textContent = 'Completá al menos un puntaje o comentario antes de enviar.';
+    return;
+  }
+
+  submitFeedbackBtn.disabled = true;
+  feedbackStatus.textContent = 'Enviando respuesta...';
+
   try {
-    await navigator.clipboard.writeText(summary);
-    feedbackStatus.textContent = 'Resumen copiado al portapapeles.';
+    await fetch(APPS_SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    });
+
+    feedbackForm.reset();
+    feedbackStatus.textContent = '¡Gracias! Tu respuesta anónima se registró correctamente.';
   } catch {
-    feedbackStatus.textContent = 'No se pudo copiar automáticamente; podés seleccionar el texto de abajo.';
+    feedbackStatus.textContent = 'Hubo un problema al enviar la respuesta. Intentá nuevamente en unos segundos.';
+  } finally {
+    submitFeedbackBtn.disabled = false;
   }
 });
 
 clearFeedbackBtn.addEventListener('click', () => {
   feedbackForm.reset();
-  feedbackOutput.classList.remove('show');
-  feedbackSummaryText.textContent = '';
   feedbackStatus.textContent = 'Formulario limpiado.';
 });
 </script>
