@@ -295,8 +295,8 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
   .hero-grid{padding-top:52px}
   h1{font-size:clamp(24px,6.8vw,34px);letter-spacing:-1px}
   .hero-sub{font-size:18px}
-  .hero-actions,.cta .hero-actions{flex-direction:column;align-items:stretch;gap:12px}
-  .hero-actions .btn,.cta .hero-actions .btn{width:100%}
+  .hero-actions,.cta .hero-actions,.about-actions{display:inline-grid;grid-auto-flow:row;grid-auto-columns:max-content;max-width:100%;gap:12px}
+  .hero-actions .btn,.cta .hero-actions .btn,.about-actions .btn{width:100%}
   .hero-visual{min-height:390px;padding:0}
   .phone{width:246px}
   .float-note{right:0;top:45px}
@@ -321,8 +321,6 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
   #clearFeedbackBtn{align-self:flex-start;width:auto;padding:9px 14px;font-size:14px}
   .about-card{padding:20px}
   .about-content h3{font-size:24px}
-  .about-actions{flex-direction:column;align-items:stretch;gap:12px}
-  .about-actions .btn{width:100%}
   .cta{padding:65px 0}
   .footer-links{gap:15px}
   .footer-bottom{font-size:12px}
@@ -673,7 +671,6 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
   </div>
   <div class="faq-list">
 
-
    <details><summary>¿Está en Google Play Store o se usa desde el navegador?</summary><p>No está publicada en Google Play Store ni en la App Store: es una aplicación web móvil que ya funciona desde el navegador en <a href="https://listanda.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--teal2);font-weight:700;text-decoration:underline">listanda.vercel.app</a> y podés sumar como acceso directo o instalar en tu celular sin ocupar espacio de una app nativa tradicional.</p></details>
 
    <details><summary>¿Cómo creo el acceso directo o instalo la app en mi celular?</summary>
@@ -1003,4 +1000,3 @@ clearFeedbackBtn.addEventListener('click', () => {
 </script>
 </body>
 </html>
-```[cite: 1]
