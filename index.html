@@ -70,7 +70,7 @@ h1{font-size:clamp(34px,4.1vw,54px);line-height:1.08;letter-spacing:-1.8px;margi
 .hero h1 em{font-style:normal;color:inherit}
 .hero-sub{font-size:21px;font-weight:650;color:#9cf0f2;margin:0 0 14px;letter-spacing:-0.3px}
 .lead{font-size:var(--fs-sub);line-height:1.58;color:#ced8db;max-width:none;margin:0 0 28px}
-.hero-actions,.cta .hero-actions,.about-actions{display:inline-grid;grid-auto-flow:column;grid-auto-columns:minmax(0,max-content);max-width:100%;gap:12px}
+.hero-actions,.cta .hero-actions,.about-actions{display:inline-grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);max-width:100%;gap:12px}
 .hero-actions .btn,.cta .hero-actions .btn,.about-actions .btn{width:100%;height:100%}
 .btn{font-size:16px}
 .btn-ghost{border:1px solid rgba(255,255,255,.32);color:white;background:transparent}
@@ -1002,4 +1002,4 @@ clearFeedbackBtn.addEventListener('click', () => {
 </html>
 ```[cite: 1, 2]
 
-¿Querés probarlo en la compu y en el celular para ver cómo se comporta?
+Probá este HTML con una recarga forzada (`Ctrl + F5` o `Cmd + Shift + R`) y fijate si en la compu ahora los dos botones de cada par miden exactamente lo mismo y tienen la misma altura.
