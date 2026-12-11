@@ -71,6 +71,7 @@ h1{font-size:clamp(34px,4.1vw,54px);line-height:1.08;letter-spacing:-1.8px;margi
 .hero-sub{font-size:21px;font-weight:650;color:#9cf0f2;margin:0 0 14px;letter-spacing:-0.3px}
 .lead{font-size:var(--fs-sub);line-height:1.58;color:#ced8db;max-width:none;margin:0 0 28px}
 .hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.cta .hero-actions{justify-content:center}
 .btn{font-size:16px}
 .btn-ghost{border:1px solid rgba(255,255,255,.32);color:white;background:transparent}
 .btn-ghost:hover{border-color:var(--teal-bright);color:#90f0f0;transform:translateY(-1px)}
@@ -273,6 +274,7 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
   .hero-visual{min-height:430px}
   .hero-copy{text-align:left}
   .hero-actions{justify-content:flex-start}
+  .cta .hero-actions{justify-content:center}
   .use-grid{grid-template-columns:repeat(2,1fr)}
   .collab-grid{gap:35px}
   .special-box{grid-template-columns:1fr}
@@ -293,6 +295,8 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
   .hero-grid{padding-top:52px}
   h1{font-size:clamp(24px,6.8vw,34px);letter-spacing:-1px}
   .hero-sub{font-size:18px}
+  .hero-actions,.cta .hero-actions{flex-direction:column;align-items:stretch;gap:12px}
+  .hero-actions .btn,.cta .hero-actions .btn{width:100%}
   .hero-visual{min-height:390px;padding:0}
   .phone{width:246px}
   .float-note{right:0;top:45px}
@@ -312,8 +316,13 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
   .use-grid{grid-template-columns:1fr 1fr;gap:10px}
   .use{padding:18px 15px}
   .plan-card,.special-box,.feedback-card{padding:22px}
+  .feedback-actions{flex-direction:column;align-items:stretch;gap:10px}
+  #submitFeedbackBtn{width:100%}
+  #clearFeedbackBtn{align-self:flex-start;width:auto;padding:9px 14px;font-size:14px}
   .about-card{padding:20px}
   .about-content h3{font-size:24px}
+  .about-actions{flex-direction:column;align-items:stretch;gap:12px}
+  .about-actions .btn{width:100%}
   .cta{padding:65px 0}
   .footer-links{gap:15px}
   .footer-bottom{font-size:12px}
@@ -677,9 +686,21 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
 
    <details><summary>¿En qué etapa está Listanda?</summary><p>Ya está operativa y lista para el uso diario, con funciones de notas, listas, plantillas y colaboración. Actualmente nos encontramos en una etapa de evolución continua: seguimos sumando mejoras y plantillas especiales, pero manteniendo siempre nuestra esencia simple, intuitiva y práctica.</p></details>
 
-   <details><summary>¿Qué diferencia hay entre crear una lista a partir de una plantilla y configurar una lista a medida?</summary><p>Las <strong>plantillas</strong> son configuraciones preestablecidas para crear listas estandarizadas de forma inmediata sin tener que pensar todo desde cero cada vez, permitiendo editarlas después a tu antojo. Por otro lado, configurar una lista <strong>a medida</strong> te da libertad total para elegir manualmente la estructura de la lista, así como los campos y funcionalidades de los elementos, aunque lleva más tiempo y puede ser más difícil para los nuevos usuarios.</p></details>
+   <details><summary>¿Qué diferencia hay entre crear una lista a partir de una plantilla y configurar una lista a medida?</summary>
+    <ul class="faq-split-list">
+     <li><strong>Partiendo de una plantilla:</strong> permite crear listas estandarizadas de forma inmediata a partir de configuraciones preestablecidas, sin pensar todo desde cero cada vez, y editarlas después a tu antojo si así lo preferís.</li>
+     <li><strong>Configurar a medida:</strong> te da libertad total para elegir manualmente la estructura de la lista, así como los campos y funcionalidades de los elementos, aunque lleva más tiempo y puede resultar más compleja al principio para nuevos usuarios.</li>
+    </ul>
+   </details>
 
-   <details><summary>¿Cuántas plantillas hay disponibles?</summary><p>Por ahora, Listanda incluye por defecto <strong>12 plantillas oficiales</strong> (que sirven como ejemplos base para nuevos usuarios) y <strong>1 plantilla especial</strong> de gastos compartidos con funciones más específicas. Vamos a seguir ampliando este catálogo con nuevas opciones. Además, podés crear y guardar tus propias <strong>plantillas personalizadas</strong> para reutilizarlas cuando quieras.</p></details>
+   <details><summary>¿Cuántas plantillas hay disponibles?</summary>
+    <p>Además de las plantillas que Listanda ofrece para usar —y cuyo catálogo se seguirá ampliando con nuevas opciones—, da la posibilidad de armar más a tu medida:</p>
+    <ul class="faq-split-list">
+     <li><strong>12 plantillas oficiales:</strong> vienen con su configuración preestablecida para situaciones cotidianas y sirven como ejemplo y base para nuevos usuarios. Están preparadas para usar directamente o modificar a tu gusto.</li>
+     <li><strong>1 plantilla especial:</strong> suman funciones específicas. Hoy está disponible la de "Gastos compartidos" que registra gastos en grupo y calcula automáticamente quién le debe a quién.</li>
+     <li><strong>Tus plantillas personalizadas:</strong> podés crear y guardar configuraciones propias para reutilizarlas cuando quieras.</li>
+    </ul>
+   </details>
 
    <details><summary>¿Cómo funciona la validación de avance en una lista?</summary>
     <p>Podés exigir un respaldo concreto antes de marcar un elemento como completado, según cómo configures la lista. Algunos ejemplos concretos son:</p>
@@ -843,7 +864,7 @@ footer{background:#12191d;color:#d7e0e2;padding:44px 0 25px}
  <div class="wrap">
   <h2>Guardá. Organizá. Compartí.</h2>
   <p>Abrí Listanda desde el navegador de tu celular, probá registrar notas y armar listas en segundos, y sumala a tu pantalla de inicio.</p>
-  <div class="hero-actions" style="justify-content:center">
+  <div class="hero-actions">
    <a class="btn" href="https://listanda.vercel.app" target="_blank" rel="noopener noreferrer">Probar en el celular&nbsp; ↗</a>
    <a class="btn btn-ghost" href="#feedback">Dejar feedback anónimo</a>
   </div>
@@ -982,3 +1003,4 @@ clearFeedbackBtn.addEventListener('click', () => {
 </script>
 </body>
 </html>
+```[cite: 1]
